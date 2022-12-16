@@ -3,24 +3,24 @@
 This wiki documents the technical issues and the solutions our team found.
 
 # Main topics
-* Lessons learned from roadblocks
-* Solving the user plant suggestion algorithm
-* Sourcing and working with plant data
-* Utilizing Firebase
-* Integrating and working with p5 within a react app
-* Deploying a react app with firebase
-* Pagination
+1. Lessons learned from roadblocks
+2. Solving the user plant suggestion algorithm
+3. Sourcing and working with plant data
+4. Utilizing Firebase
+5. Integrating and working with p5 within a react app
+6. Deploying a react app with firebase
+7. Pagination
 
-## Lessons learned from roadblocks
+## 1 Lessons learned from roadblocks
 
-## Solving the user plant suggestion algorithm
+## 2 Solving the user plant suggestion algorithm
 
-## Sourcing and working with plant data
+## 3 Sourcing and working with plant data
 
-## Utilizing Firebase
+## 4 Utilizing Firebase
 
-## Integrating and working with p5 within a react app
+## 5 Integrating and working with p5 within a react app
 
-## Deploying a react app with firebase
+## 6 Deploying a react app with firebase
 
-## Pagination
+## 7 Pagination
